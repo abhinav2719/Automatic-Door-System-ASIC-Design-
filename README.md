@@ -223,7 +223,7 @@ These enhancements can help evolve the existing controller into a smart, secure 
 
  Project Contributors
 
-Abhinav 
+Abhinav &
 Shruti Ranjit Choudhary
 
 
