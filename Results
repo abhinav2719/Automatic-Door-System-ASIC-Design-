@@ -1,1 +1,25 @@
 
+ Results and Implementation
+
+ 1. Finite State Machine (FSM) Design
+
+The automatic door controller is implemented using a four-state Finite State Machine (FSM), consisting of IDLE, OPEN, WAIT, and CLOSE states. The controller responds to motion sensor inputs and manages the door opening, waiting, and closing operations through defined state transitions.
+
+
+
+ 2. RTL Simulation Results
+
+RTL simulation verifies the functionality of the automatic door controller. The waveform illustrates the clock, motion sensor input, reset, motor control signals, and FSM state transitions. It confirms the expected opening and closing sequence based on motion detection and the programmed delay.
+
+
+
+ 3. Qflow ASIC Implementation
+
+The design is processed through the Qflow ASIC implementation flow, covering synthesis, placement, static timing analysis, routing, post-route timing analysis, DRC, LVS, and GDS generation.
+
+
+
+ 4. Physical Layout and Routing
+
+The final physical layout illustrates the placement of standard cells and routing interconnections generated during the ASIC implementation process. It represents the physical realization of the synthesized automatic door controller.
+
