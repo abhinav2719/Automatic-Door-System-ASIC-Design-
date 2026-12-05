@@ -7,6 +7,7 @@ The automatic door controller is implemented using a four-state Finite State Mac
 
 
 
+
  2. RTL Simulation Results
 
 RTL simulation verifies the functionality of the automatic door controller. The waveform illustrates the clock, motion sensor input, reset, motor control signals, and FSM state transitions. It confirms the expected opening and closing sequence based on motion detection and the programmed delay.
