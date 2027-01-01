@@ -1,9 +1,9 @@
 # Automatic-Door-System-ASIC-Design-
 
 
-Design and Implementation of an Automatic Door Controller Using Verilog HDL and ASIC Design Flow
+# Design and Implementation of an Automatic Door Controller Using Verilog HDL and ASIC Design Flow
 
- Project Overview
+# Project Overview
 
 The Automatic Door Sytem is a digital hardware design project that implements an automated door control mechanism using Application-Specific Integrated Circuit (ASIC) design methodology.
 
@@ -13,7 +13,7 @@ Unlike conventional microcontroller-based implementations, this project explores
 
 The design is simulated, synthesized and physically implemented using open-source EDA tools, including Icarus Verilog, EPWave, Qflow and Magic VLSI.
 
- Project Objectives
+# Project Objectives
 
 - Design an automatic door controller using Verilog HDL.
 - Implement FSM-based control logic for door operation.
@@ -23,7 +23,7 @@ The design is simulated, synthesized and physically implemented using open-sourc
 - Generate and visualize the physical layout using Magic VLSI.
 - Explore hardware optimization in terms of area, timing and power efficiency.
 
-  System Architecture
+ # System Architecture
 
 The proposed system consists of the following major components:
 
@@ -35,7 +35,7 @@ The proposed system consists of the following major components:
 | Motor Driver | Interfaces the control signals with the motor. |
 | DC Motor | Performs the physical opening and closing operation. |
 
- Functional Workflow
+# Functional Workflow
 
 1. The system remains in the IDLE state while waiting for motion detection.
 2. When the IR sensor detects a person, the FSM transitions to the OPEN state.
@@ -44,7 +44,7 @@ The proposed system consists of the following major components:
 5. After the waiting interval, the FSM transitions to the CLOSE state.
 6. Once the closing operation is completed, the system returns to IDLE.
 
- Finite State Machine (FSM)
+# Finite State Machine (FSM)
 
 The intended system architecture consists of four states:
 
@@ -55,7 +55,7 @@ The intended system architecture consists of four states:
 | WAIT | 10 | Keeps the door open for a predefined duration. |
 | CLOSE | 11 | Activates the door-closing mechanism. |
 
-State Transitions
+# State Transitions
 
 - IDLE → OPEN: Motion detected.
 - OPEN → WAIT: Door-opening operation completed.
@@ -64,7 +64,7 @@ State Transitions
 
 The FSM provides a structured approach to controlling the door through sequential state transitions.
 
- Technologies and Tools Used
+# Technologies and Tools Used
 
 | Technology | Purpose |
 |---|---|
@@ -76,7 +76,7 @@ The FSM provides a structured approach to controlling the door through sequentia
 | Magic VLSI | Physical layout visualization and verification |
 | Ubuntu Linux | Development environment |
 
- ASIC Design Implementation
+# ASIC Design Implementation
 
 The project follows an ASIC-oriented RTL-to-layout implementation flow.
 
@@ -112,7 +112,7 @@ Design Rule Check (DRC) is performed to examine physical layout compliance with 
 
 The project report documents successful routing and DRC verification of the generated layout.
 
- Simulation and Verification
+# Simulation and Verification
 
 The design is tested under different input conditions to examine the FSM operation.
 
@@ -127,7 +127,7 @@ The documented simulation scenarios include:
 
 A waveform is generated using the Verilog testbench to observe the transitions between states and corresponding output signals.
 
- Physical Design Output
+# Physical Design Output
 
 The final physical layout is generated using the Qflow and Magic VLSI design flow.
 
@@ -141,7 +141,7 @@ The layout contains standard cells such as:
 
 The physical layout demonstrates the conversion of the RTL-based controller into a standard-cell-based hardware implementation.
 
- Repository Structure
+# Repository Structure
 
 
 Automatic-Door-System-ASIC/
@@ -175,7 +175,7 @@ Automatic-Door-System-ASIC/
 
 
 
- Future Scope and Enhancements
+# Future Scope and Enhancements
 
 The existing design provides a foundation for developing more advanced automatic door control systems.
 
@@ -240,17 +240,17 @@ The final physical layout illustrates the placement of standard cells and routin
 
 ![Physical Layout](3.jpg)
 
-  References
+ # References
 
 1. Neil H. E. Weste and David Money Harris, *CMOS VLSI Design: A Circuits and Systems Perspective*, Pearson Education, 2010.
 2. Stephen Brown and Zvonko Vranesic, *Fundamentals of Digital Logic with Verilog Design*, McGraw-Hill, 2013.
 3. ModelSim User Manual.
 4. Xilinx Vivado Design Suite User Guide.
 
- Project Contributors
+# Project Contributors
 
-Abhinav &
-Shruti Ranjit Choudhary
+# Abhinav &
+# Shruti Ranjit Choudhary
 
 
 
