@@ -64,7 +64,7 @@ The intended system architecture consists of four states:
 
 The FSM provides a structured approach to controlling the door through sequential state transitions.
 
-# Technologies and Tools Used
+# Tools & Technology Used
 
 | Technology | Purpose |
 |---|---|
@@ -249,12 +249,11 @@ The final physical layout illustrates the placement of standard cells and routin
 
 # Project Contributors
 
-# Abhinav &
-# Shruti Ranjit Choudhary
+ Abhinav & Shruti Ranjit Choudhary
 
 
 
-Acknowledgements
+# Acknowledgements
 
 This project provided practical exposure to digital system design, Verilog-based hardware description, FSM implementation, functional verification and the ASIC physical design process.
 
